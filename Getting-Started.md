@@ -1,0 +1,5 @@
+- Install
+
+- env setup
+
+- serve
